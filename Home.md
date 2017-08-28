@@ -8,6 +8,11 @@ You can do that in several steps :
 - A technician configure your fast execution tasks by access
 - Finally, the collobarators and you can fastly execute tasks, show and export reports
 
-Here is the database diagram
+Technologies chosen :
+- PHP (Laravel Framework)
+- MySQL
+- Javascript (jQuery)
+
+Here is the MySQL database diagram :
 
 ![DataBase](http://kiyan.berenice.net/thebigivan/TheBigIvan.png)
